@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Quiz</title>
+
+<style>
+
+/* ===== Background ===== */
+body{
+background: linear-gradient(to right, #11998e, #38ef7d);
+font-family: Arial;
+}
+
+/* ===== Main Box ===== */
+.box{
+width:700px;
+margin:auto;
+background:white;
+padding:20px;
+margin-top:40px;
+border-radius:15px;
+box-shadow:0 0 15px rgba(0,0,0,0.3);
+}
+
+/* ===== Heading ===== */
+.box h2{
+text-align:center;
+color:#11998e;
+}
+
+/* ===== Question Style ===== */
+#qbox p{
+font-weight:bold;
+margin-top:15px;
+}
+
+/* ===== Input ===== */
+input{
+width:95%;
+padding:8px;
+margin:5px 0 12px 0;
+border:2px solid #11998e;
+border-radius:8px;
+outline:none;
+}
+
+input:focus{
+border-color:#38ef7d;
+}
+
+/* ===== Button ===== */
+button{
+display:block;
+margin:auto;
+padding:10px 30px;
+background:linear-gradient(to right,#11998e,#38ef7d);
+border:none;
+color:white;
+font-size:16px;
+border-radius:20px;
+cursor:pointer;
+}
+
+button:hover{
+background:linear-gradient(to right,#38ef7d,#11998e);
+}
+
+</style>
+
+</head>
+
+<body onload="loadQuiz()">
+
+<div class="box">
+
+<h2>Quiz</h2>
+
+<div id="qbox"></div>
+
+<button onclick="submitQuiz()">Submit</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+<footer style="text-align:center; color:white; margin-top:20px;">
+
+<p>&copy; 2024 MyWebsite. All rights reserved.</p>
+
+<h1 style="text-align:center;">CREATE BY SATYANSHU SAXENA</h1>
+
+</footer>
+
+</html>

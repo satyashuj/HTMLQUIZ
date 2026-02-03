@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Certificate</title>
+
+<style>
+
+/* ===== Background ===== */
+body{
+background: linear-gradient(to right, #f7971e, #ffd200);
+font-family: Arial;
+}
+
+/* ===== Certificate Box ===== */
+#certificate{
+margin-top:20px;
+}
+
+/* ===== Common Certificate ===== */
+.cert{
+width:900px;
+margin:20px auto;
+padding:30px;
+text-align:center;
+border-radius:10px;
+}
+
+/* ===== 6 Different Designs ===== */
+
+.template1{
+border:15px solid #0a2a5a;
+background:#e3ecff;
+}
+
+.template2{
+border:15px double maroon;
+background:#fff5f5;
+}
+
+.template3{
+border:10px dashed green;
+background:#e8ffe8;
+}
+
+.template4{
+border:12px solid #b8860b;
+background:#fff8e1;
+}
+
+.template5{
+border:10px solid purple;
+background:#f3e5f5;
+}
+
+.template6{
+border:10px solid #1b5e20;
+background:#e8f5e9;
+}
+
+/* ===== Name Style ===== */
+.username{
+font-family:cursive;
+font-size:32px;
+color:#b71c1c;
+}
+
+/* ===== Footer ===== */
+.foot{
+display:flex;
+justify-content:space-between;
+margin-top:30px;
+font-weight:bold;
+}
+
+/* ===== Print Button ===== */
+button{
+padding:10px 25px;
+background:linear-gradient(to right,#f7971e,#ffd200);
+border:none;
+color:black;
+font-size:16px;
+border-radius:20px;
+cursor:pointer;
+}
+
+button:hover{
+background:linear-gradient(to right,#ffd200,#f7971e);
+}
+
+/* ===== Print me button hide ===== */
+@media print{
+button{
+display:none;
+}
+}
+
+</style>
+
+</head>
+
+<body onload="showCertificate()">
+
+<div id="certificate"></div>
+
+<center>
+<button onclick="window.print()">Print Certificate</button>
+</center>
+
+<script src="script.js"></script>
+
+</body>
+<footer style="text-align:center; color:white; margin-top:20px;">
+
+<p>&copy; 2024 MyWebsite. All rights reserved.</p>
+
+<h1 style="text-align:center;">CREATE BY SATYANSHU SAXENA</h1>
+
+</footer>
+
+</html>

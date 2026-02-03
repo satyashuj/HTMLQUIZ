@@ -1,0 +1,76 @@
+body{
+background:#f0f0f0;
+font-family:Arial;
+}
+
+.box{
+width:400px;
+margin:auto;
+background:white;
+padding:20px;
+margin-top:40px;
+text-align:center;
+}
+
+input{
+width:90%;
+padding:8px;
+margin:5px;
+}
+
+button{
+padding:8px 20px;
+}
+
+/* ===== CERTIFICATE ===== */
+
+.cert{
+width:900px;
+margin:20px auto;
+padding:30px;
+text-align:center;
+}
+
+/* 6 DIFFERENT DESIGNS */
+
+.template1{
+border:15px solid #0a2a5a;
+background:#e3ecff;
+}
+
+.template2{
+border:15px double maroon;
+background:#fff5f5;
+}
+
+.template3{
+border:10px dashed green;
+background:#e8ffe8;
+}
+
+.template4{
+border:12px solid #b8860b;
+background:#fff8e1;
+}
+
+.template5{
+border:10px solid purple;
+background:#f3e5f5;
+}
+
+.template6{
+border:10px solid #1b5e20;
+background:#e8f5e9;
+}
+
+.username{
+font-family:cursive;
+font-size:30px;
+color:#b71c1c;
+}
+
+.foot{
+display:flex;
+justify-content:space-between;
+margin-top:30px;
+}

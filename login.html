@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login</title>
+
+<style>
+
+/* ===== Background ===== */
+body{
+background: linear-gradient(to right, #ff512f, #dd2476);
+font-family: Arial;
+}
+
+/* ===== Box ===== */
+.box{
+width:380px;
+margin:auto;
+background:white;
+padding:25px;
+margin-top:70px;
+text-align:center;
+border-radius:15px;
+box-shadow:0 0 15px rgba(0,0,0,0.3);
+}
+
+/* ===== Heading ===== */
+.box h2{
+color:#dd2476;
+}
+
+/* ===== Inputs ===== */
+input{
+width:90%;
+padding:10px;
+margin:8px;
+border:2px solid #dd2476;
+border-radius:8px;
+outline:none;
+}
+
+input:focus{
+border-color:#ff512f;
+}
+
+/* ===== Button ===== */
+button{
+padding:10px 25px;
+margin:10px;
+background:linear-gradient(to right,#ff512f,#dd2476);
+border:none;
+color:white;
+font-size:16px;
+border-radius:20px;
+cursor:pointer;
+}
+
+button:hover{
+background:linear-gradient(to right,#dd2476,#ff512f);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+<h2>Login</h2>
+
+<input id="lemail" placeholder="Email"><br>
+<input id="lpass" type="password" placeholder="Password"><br>
+
+<button onclick="login()">Login</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+<footer style="text-align:center; color:white; margin-top:20px;">
+
+<p>&copy; 2024 MyWebsite. All rights reserved.</p>
+
+<h1 style="text-align:center;">CREATE BY SATYANSHU SAXENA</h1>
+
+</footer>
+
+</html>

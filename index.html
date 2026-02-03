@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Register</title>
+
+<style>
+
+/* ===== Page Background ===== */
+body{
+background: linear-gradient(to right, #36d1dc, #5b86e5);
+font-family: Arial;
+}
+
+/* ===== Main Box ===== */
+.box{
+width:400px;
+margin:auto;
+background:white;
+padding:25px;
+margin-top:60px;
+text-align:center;
+border-radius:15px;
+box-shadow:0 0 15px rgba(0,0,0,0.3);
+}
+
+/* ===== Heading ===== */
+.box h2{
+color:#5b86e5;
+}
+
+/* ===== Input Design ===== */
+input{
+width:90%;
+padding:10px;
+margin:8px;
+border:2px solid #5b86e5;
+border-radius:8px;
+outline:none;
+}
+
+input:focus{
+border-color:#36d1dc;
+}
+
+/* ===== Button ===== */
+button{
+padding:10px 25px;
+margin:10px;
+background:linear-gradient(to right,#36d1dc,#5b86e5);
+border:none;
+color:white;
+font-size:16px;
+border-radius:20px;
+cursor:pointer;
+}
+
+button:hover{
+background:linear-gradient(to right,#5b86e5,#36d1dc);
+}
+
+/* ===== Link ===== */
+a{
+color:#5b86e5;
+text-decoration:none;
+font-weight:bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+<h2>Create Account</h2>
+
+<input id="name" placeholder="Name"><br>
+<input id="email" placeholder="Email"><br>
+<input id="pass" type="password" placeholder="Password"><br>
+
+<button onclick="register()">Register</button>
+
+<p>Already have account? <a href="login.html">Login</a></p>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+<footer style="text-align:center; color:white; margin-top:20px;">
+
+<p>&copy; 2024 MyWebsite. All rights reserved.</p>
+
+<h1 style="text-align:center;">CREATE BY SATYANSHU SAXENA</h1>
+
+</footer>
